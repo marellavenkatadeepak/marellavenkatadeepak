@@ -25,9 +25,10 @@ Third-year BE student in Computer Science and Engineering at BMS Institute of Te
 
 ## Open source
 
+- **Merged** · [mlpack #4294](https://github.com/mlpack/mlpack/pull/4294) fixed how the C++ ARFF loader counts and parses data rows. I added a regression test covering blank lines and comments.
 - **Merged** · [C2SI DataLoom #867](https://github.com/c2siorg/dataloom/pull/867) resolved conflict markers in the environment template and documented configuration settings.
 - **Merged** · [Dayflow #3](https://github.com/nitishssh/odoo-dayflow/pull/3) mapped application routes and architecture. [Dayflow #21](https://github.com/nitishssh/odoo-dayflow/pull/21) expanded the technical wiki.
-- **Submitted for review** · [ImageLab #724](https://github.com/c2siorg/imagelab/pull/724) preserves image transparency during filtering. [TensorMap #698](https://github.com/c2siorg/tensormap/pull/698) checks for infinite values before transformations. [mlpack #4294](https://github.com/mlpack/mlpack/pull/4294) handles blank lines and comments in ARFF data.
+- **Submitted for review** · [ImageLab #724](https://github.com/c2siorg/imagelab/pull/724) preserves image transparency during filtering. [TensorMap #698](https://github.com/c2siorg/tensormap/pull/698) checks for infinite values before transformations.
 
 ## Research and publications
 
