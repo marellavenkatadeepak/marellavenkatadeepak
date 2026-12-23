@@ -1,6 +1,8 @@
 # Marella Venkata Deepak
 
-I build developer tools and monitoring applications with Python and TypeScript. **Available for paid remote software engineering internships.**
+I build backend systems and developer tools with Python and TypeScript. I am looking for a paid part-time internship in Bengaluru or remote within India.
+
+[Engineering portfolio](https://marellavenkatadeepak.github.io/marella-portfolio/) · [TaskForge architecture](https://github.com/marellavenkatadeepak/taskforge/blob/main/ARCHITECTURE.md)
 
 ## About me
 
@@ -10,6 +12,7 @@ Third-year BE student in Computer Science and Engineering at BMS Institute of Te
 
 | Project | What to explore | Demo |
 | --- | --- | --- |
+| [TaskForge](https://github.com/marellavenkatadeepak/taskforge) | Follow a job from the PostgreSQL outbox through Redis to Celery. In a local failure drill, a second worker finished the interrupted job in 29 seconds. | [Local measurements](https://github.com/marellavenkatadeepak/taskforge/blob/main/BENCHMARKS.md) |
 | [CodeLens](https://github.com/marellavenkatadeepak/codelens) | Compare rule-based code findings with optional AI feedback. | [Open CodeLens](https://codelens-rosy.vercel.app) |
 | [Sentinel](https://github.com/marellavenkatadeepak/sentinel) | Trace a URL risk assessment through rules and a phishing classifier. | [Open Sentinel](https://sentinel-green-tau.vercel.app) |
 | [CloudPulse](https://github.com/marellavenkatadeepak/cloudpulse) | Follow an uptime check from response time to incident tracking. | [Open CloudPulse](https://cloudpulse-inky.vercel.app) |
@@ -19,7 +22,7 @@ Third-year BE student in Computer Science and Engineering at BMS Institute of Te
 
 ![Python](https://img.shields.io/badge/Python-27577C) ![TypeScript](https://img.shields.io/badge/TypeScript-255A9B) ![Java](https://img.shields.io/badge/Java-873B2E) ![FastAPI](https://img.shields.io/badge/FastAPI-00695C) ![React](https://img.shields.io/badge/React-243B53)
 
-- **Web and APIs** · React, Next.js, FastAPI, SQLAlchemy
+- **Web and APIs** · React, Next.js, FastAPI, SQLAlchemy, PostgreSQL, Redis, Celery
 - **Applied AI and ML** · Gemini API integration, classification, model inference
 - **Delivery and testing** · Docker Compose, GitHub Actions, pytest, JUnit
 
@@ -30,7 +33,7 @@ Third-year BE student in Computer Science and Engineering at BMS Institute of Te
 - **Merged** · [Dayflow #3](https://github.com/nitishssh/odoo-dayflow/pull/3) mapped application routes and architecture. [Dayflow #21](https://github.com/nitishssh/odoo-dayflow/pull/21) expanded the technical wiki.
 - **Submitted for review** · [ImageLab #724](https://github.com/c2siorg/imagelab/pull/724) preserves image transparency during filtering. [TensorMap #698](https://github.com/c2siorg/tensormap/pull/698) checks for infinite values before transformations.
 
-## Research and publications
+## Research
 
 **MediChain AI: Post-Quantum Security in Decentralized Health Records**  
 Accepted at ICDDS'26.
@@ -42,4 +45,3 @@ I’m working on evaluating generative AI responses, monitoring cloud services a
 ## Contact
 
 Bengaluru, India · [GitHub @marellavenkatadeepak](https://github.com/marellavenkatadeepak) · [Public pull requests](https://github.com/search?q=author%3Amarellavenkatadeepak+is%3Apr&type=pullrequests)
-
