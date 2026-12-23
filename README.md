@@ -1,16 +1,47 @@
-## Hi there 👋
+# Marella Venkata Deepak
 
-<!--
-**marellavenkatadeepak/marellavenkatadeepak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build backend systems and developer tools with Python and TypeScript. I am looking for a paid part-time internship in Bengaluru or remote within India.
 
-Here are some ideas to get you started:
+[Engineering portfolio](https://marellavenkatadeepak.github.io/marella-portfolio/) · [TaskForge architecture](https://github.com/marellavenkatadeepak/taskforge/blob/main/ARCHITECTURE.md)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+Third-year BE student in Computer Science and Engineering at BMS Institute of Technology and Management, Bengaluru, India. I’m interested in how teams can make AI-assisted decisions easier to check, from code review findings to phishing risk scores.
+
+## Featured projects
+
+| Project | What to explore | Demo |
+| --- | --- | --- |
+| [TaskForge](https://github.com/marellavenkatadeepak/taskforge) | Follow a job from the PostgreSQL outbox through Redis to Celery. In a local failure drill, a second worker finished the interrupted job in 29 seconds. | [Local measurements](https://github.com/marellavenkatadeepak/taskforge/blob/main/BENCHMARKS.md) |
+| [CodeLens](https://github.com/marellavenkatadeepak/codelens) | Compare rule-based code findings with optional AI feedback. | [Open CodeLens](https://codelens-rosy.vercel.app) |
+| [Sentinel](https://github.com/marellavenkatadeepak/sentinel) | Trace a URL risk assessment through rules and a phishing classifier. | [Open Sentinel](https://sentinel-green-tau.vercel.app) |
+| [CloudPulse](https://github.com/marellavenkatadeepak/cloudpulse) | Follow an uptime check from response time to incident tracking. | [Open CloudPulse](https://cloudpulse-inky.vercel.app) |
+| [MediChain AI](https://github.com/marellavenkatadeepak/medic) | Team prototype for health records. I contributed to the records contract and appointment booking. | Local setup |
+
+## Technical skills
+
+![Python](https://img.shields.io/badge/Python-27577C) ![TypeScript](https://img.shields.io/badge/TypeScript-255A9B) ![Java](https://img.shields.io/badge/Java-873B2E) ![FastAPI](https://img.shields.io/badge/FastAPI-00695C) ![React](https://img.shields.io/badge/React-243B53)
+
+- **Web and APIs** · React, Next.js, FastAPI, SQLAlchemy, PostgreSQL, Redis, Celery
+- **Applied AI and ML** · Gemini API integration, classification, model inference
+- **Delivery and testing** · Docker Compose, GitHub Actions, pytest, JUnit
+
+## Open source
+
+- **Merged** · [mlpack #4294](https://github.com/mlpack/mlpack/pull/4294) fixed how the C++ ARFF loader counts and parses data rows. I added a regression test covering blank lines and comments.
+- **Merged** · [C2SI DataLoom #867](https://github.com/c2siorg/dataloom/pull/867) resolved conflict markers in the environment template and documented configuration settings.
+- **Merged** · [Dayflow #3](https://github.com/nitishssh/odoo-dayflow/pull/3) mapped application routes and architecture. [Dayflow #21](https://github.com/nitishssh/odoo-dayflow/pull/21) expanded the technical wiki.
+- **Submitted for review** · [ImageLab #724](https://github.com/c2siorg/imagelab/pull/724) preserves image transparency during filtering. [TensorMap #698](https://github.com/c2siorg/tensormap/pull/698) checks for infinite values before transformations.
+
+## Research
+
+**MediChain AI: Post-Quantum Security in Decentralized Health Records**  
+Accepted at ICDDS'26.
+
+## Currently learning
+
+I’m working on evaluating generative AI responses, monitoring cloud services and writing regression tests for open-source projects as I prepare for GSoC 2027.
+
+## Contact
+
+Bengaluru, India · [GitHub @marellavenkatadeepak](https://github.com/marellavenkatadeepak) · [Public pull requests](https://github.com/search?q=author%3Amarellavenkatadeepak+is%3Apr&type=pullrequests)
