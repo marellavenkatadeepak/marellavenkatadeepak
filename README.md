@@ -8,11 +8,16 @@ I build backend systems and developer tools with Python and TypeScript. I am loo
 
 Third-year BE student in Computer Science and Engineering at BMS Institute of Technology and Management, Bengaluru, India. I’m interested in how teams can make AI-assisted decisions easier to check, from code review findings to phishing risk scores.
 
+## Experience
+
+**IEEE Computer Society Bangalore Chapter** · 1 April – 30 September 2026  
+Completed the six-month Internship and Mentorship Program (IAMPro’26).
+
 ## Featured projects
 
 | Project | What to explore | Demo |
 | --- | --- | --- |
-| [TaskForge](https://github.com/marellavenkatadeepak/taskforge) | Follow a job from the PostgreSQL outbox through Redis to Celery. In a local failure drill, a second worker finished the interrupted job in 29 seconds. | [Local measurements](https://github.com/marellavenkatadeepak/taskforge/blob/main/BENCHMARKS.md) |
+| [TaskForge](https://github.com/marellavenkatadeepak/taskforge) | Follow a job from the PostgreSQL outbox through Redis to Celery. In a local failure drill, a second worker finished the interrupted job in 29 seconds. | [Browser demo](https://marellavenkatadeepak.github.io/taskforge/) |
 | [CodeLens](https://github.com/marellavenkatadeepak/codelens) | Compare rule-based code findings with optional AI feedback. | [Open CodeLens](https://codelens-rosy.vercel.app) |
 | [Sentinel](https://github.com/marellavenkatadeepak/sentinel) | Trace a URL risk assessment through rules and a phishing classifier. | [Open Sentinel](https://sentinel-green-tau.vercel.app) |
 | [CloudPulse](https://github.com/marellavenkatadeepak/cloudpulse) | Follow an uptime check from response time to incident tracking. | [Open CloudPulse](https://cloudpulse-inky.vercel.app) |
@@ -36,7 +41,9 @@ Third-year BE student in Computer Science and Engineering at BMS Institute of Te
 ## Research
 
 **MediChain AI: Post-Quantum Security in Decentralized Health Records**  
-Accepted at ICDDS'26.
+Second author of four. Accepted at the 5th International Conference on Data, Decision and Systems (ICDDS 2026). Our paper examines time-limited emergency access to decentralized health records.
+
+[Official acceptance entry](https://github.com/ieeecsbangalorechapter/icdds/blob/63554f1547be34b39e7989a938b38ea5022c9c9b/data/accepted-papers-data.js#L116-L117) · [Research and prototype](https://github.com/marellavenkatadeepak/medic/blob/main/RESEARCH.md)
 
 ## Currently learning
 
@@ -45,4 +52,3 @@ I’m working on evaluating generative AI responses, monitoring cloud services a
 ## Contact
 
 Bengaluru, India · [GitHub @marellavenkatadeepak](https://github.com/marellavenkatadeepak) · [Public pull requests](https://github.com/search?q=author%3Amarellavenkatadeepak+is%3Apr&type=pullrequests)
-
