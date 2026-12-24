@@ -1,6 +1,6 @@
 # Marella Venkata Deepak
 
-I build backend systems and developer tools with Python and TypeScript. I am looking for a paid part-time internship in Bengaluru or remote within India.
+I build backend systems and developer tools with Python and TypeScript. I am looking for a paid internship in Bengaluru or remote within India and can work up to eight hours a day.
 
 [Engineering portfolio](https://marellavenkatadeepak.github.io/marella-portfolio/) · [TaskForge architecture](https://github.com/marellavenkatadeepak/taskforge/blob/main/ARCHITECTURE.md)
 
@@ -45,3 +45,4 @@ I’m working on evaluating generative AI responses, monitoring cloud services a
 ## Contact
 
 Bengaluru, India · [GitHub @marellavenkatadeepak](https://github.com/marellavenkatadeepak) · [Public pull requests](https://github.com/search?q=author%3Amarellavenkatadeepak+is%3Apr&type=pullrequests)
+
