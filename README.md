@@ -2,7 +2,7 @@
 
 I build backend systems and developer tools with Python and TypeScript. I am looking for a paid internship in Bengaluru or remote within India and can work up to eight hours a day.
 
-[Engineering portfolio](https://marellavenkatadeepak.github.io/marella-portfolio/) · [TaskForge architecture](https://github.com/marellavenkatadeepak/taskforge/blob/main/ARCHITECTURE.md)
+[LinkedIn](https://www.linkedin.com/in/marella-venkata-deepak-2173a0357/) · [Engineering portfolio](https://marellavenkatadeepak.github.io/marella-portfolio/) · [TaskForge architecture](https://github.com/marellavenkatadeepak/taskforge/blob/main/ARCHITECTURE.md)
 
 ## About me
 
