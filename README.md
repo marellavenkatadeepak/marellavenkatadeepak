@@ -36,9 +36,8 @@ Completed the six-month Internship and Mentorship Program (IAMPro’26).
 - **Merged** · [mlpack #4294](https://github.com/mlpack/mlpack/pull/4294) fixed how the C++ ARFF loader counts and parses data rows. I added a regression test covering blank lines and comments.
 - **Merged** · [C2SI DataLoom #867](https://github.com/c2siorg/dataloom/pull/867) resolved conflict markers in the environment template and documented configuration settings.
 - **Merged** · [Dayflow #3](https://github.com/nitishssh/odoo-dayflow/pull/3) mapped application routes and architecture. [Dayflow #21](https://github.com/nitishssh/odoo-dayflow/pull/21) expanded the technical wiki.
-- **Merged** · C2SI ImageLab [#715](https://github.com/c2siorg/imagelab/pull/715) and [#722](https://github.com/c2siorg/imagelab/pull/722) preserve the original alpha channel when applying morphological operations and blur filters to BGRA images.
-- **Merged** · [C2SI TensorMap #698](https://github.com/c2siorg/tensormap/pull/698) rejects infinite values before statistics-based transforms.
-- **In review** · [mlpack #4318](https://github.com/mlpack/mlpack/pull/4318) checks the number of fields in a dense ARFF row before updating the matrix or category mappings. [ImageLab #667](https://github.com/c2siorg/imagelab/pull/667) adds automated test and type checks for incoming contributions.
+- **Merged** · C2SI ImageLab · Preserved transparency through [morphological operations](https://github.com/c2siorg/imagelab/pull/715), [blur filters](https://github.com/c2siorg/imagelab/pull/722) and [erosion and dilation](https://github.com/c2siorg/imagelab/pull/724). Fixed [grayscale shape handling in exported Python](https://github.com/c2siorg/imagelab/pull/713) and added [automated test and type checks](https://github.com/c2siorg/imagelab/pull/667).
+- **Merged** · C2SI TensorMap · Added [finite-value checks](https://github.com/c2siorg/tensormap/pull/698) so infinite inputs can’t distort statistics. Extended the checks to [mean and median imputation](https://github.com/c2siorg/tensormap/pull/961) so missing values can still be filled safely.
 
 ## Research
 
